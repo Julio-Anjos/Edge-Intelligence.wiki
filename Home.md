@@ -4,6 +4,6 @@ This work aims to provide Edge Intelligence under IoT devices with hardware enou
 
 First experiments:
 
-To add entropy as a data quality control tool in edge devices. [PFG-Lellis](https://github.com/Julio-Anjos/Edge-Intelligence-E-entropy)
+1. Add entropy as a data quality control tool with distributed intelligent edge devices using Federated Learning. [PFG-Lellis](https://github.com/Julio-Anjos/Edge-Intelligence-E-entropy)
 
-To provide a Hierarchical Learning architecture enabling Distributed Deep Learning over the Internet. [PFG-Rosano](https://github.com/Julio-Anjos/edge-intelligence-HL)
+2. Provide a Hierarchical Learning architecture enabling Distributed Deep Learning over the Internet. [PFG-Rosano](https://github.com/Julio-Anjos/edge-intelligence-HL)
