@@ -7,3 +7,5 @@ First experiments:
 1. Add [entropy as a data quality control tool](https://github.com/Julio-Anjos/Edge-Intelligence-E-entropy) with distributed intelligent edge devices using Federated Learning. 
 
 2. Provide a [Hierarchical Learning architecture](https://github.com/Julio-Anjos/edge-intelligence-HL) enabling Distributed Deep Learning over the Internet.
+
+2. Add a [Federated Learning Blockchain](https://github.com/Julio-Anjos/PlataformFL) to provide Distributed Deep Learning over the Internet.
