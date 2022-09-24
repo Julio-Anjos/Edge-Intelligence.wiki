@@ -8,4 +8,4 @@ Current experiments:
 
 2. 08/2022 - Provide a [Hierarchical Learning architecture](https://github.com/Julio-Anjos/edge-intelligence-HL) enabling Distributed Deep Learning over the Internet.
 
-2. 10/2022 - Add a [Federated Learning Blockchain](https://github.com/Julio-Anjos/PlataformFL) to provide Distributed Deep Learning over the Internet.
+2. 09/2022 - Add a [Federated Learning Blockchain](https://github.com/Julio-Anjos/PlataformFL) to provide Distributed Deep Learning over the Internet.
