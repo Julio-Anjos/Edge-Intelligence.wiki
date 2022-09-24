@@ -2,10 +2,10 @@ Welcome to the Edge-Intelligence Researches Wiki.
 
 This work aims to provide Edge Intelligence under IoT devices with hardware enough for Machine Learning processing. These researches result from undergraduate, Master's, and doctoral student guidance.
 
-First experiments:
+Current experiments:
 
-1. Add [entropy as a data quality control tool](https://github.com/Julio-Anjos/Edge-Intelligence-E-entropy) with distributed intelligent edge devices using Federated Learning. 
+1. 07/2022 - Add [entropy as a data quality control tool](https://github.com/Julio-Anjos/Edge-Intelligence-E-entropy) with distributed intelligent edge devices using Federated Learning. 
 
-2. Provide a [Hierarchical Learning architecture](https://github.com/Julio-Anjos/edge-intelligence-HL) enabling Distributed Deep Learning over the Internet.
+2. 08/2022 - Provide a [Hierarchical Learning architecture](https://github.com/Julio-Anjos/edge-intelligence-HL) enabling Distributed Deep Learning over the Internet.
 
-2. Add a [Federated Learning Blockchain](https://github.com/Julio-Anjos/PlataformFL) to provide Distributed Deep Learning over the Internet.
+2. 10/2022 - Add a [Federated Learning Blockchain](https://github.com/Julio-Anjos/PlataformFL) to provide Distributed Deep Learning over the Internet.
